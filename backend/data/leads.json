@@ -1,0 +1,134 @@
+[
+  {
+    "_id": "ht97kon98",
+    "name": "test1",
+    "email": "test@gmail.com",
+    "phone": "+915445588467",
+    "company": "Flipkart",
+    "status": "Contacted",
+    "notes": "",
+    "createdAt": "2026-06-06T14:19:17.204Z"
+  },
+  {
+    "_id": "usz2qjmua",
+    "name": "test2",
+    "email": "test2@gmail.com",
+    "phone": "+148552264",
+    "company": "Flipkart",
+    "status": "New",
+    "notes": "From USA +1",
+    "createdAt": "2026-06-06T14:27:40.397Z"
+  },
+  {
+    "_id": "xdvd7l5qu",
+    "name": "Jinit Rathod",
+    "email": "jinitrathod24@gmail.com",
+    "phone": "+918452004417",
+    "company": "Amazon",
+    "status": "Converted",
+    "notes": "",
+    "createdAt": "2026-06-06T14:31:32.433Z"
+  },
+  {
+    "_id": "95neeqal4",
+    "name": "Jerry shine",
+    "email": "jerry@gamil.com",
+    "phone": "+443456983405",
+    "company": "Apple",
+    "status": "Converted",
+    "notes": "He is from UK",
+    "createdAt": "2026-06-06T14:32:52.977Z"
+  },
+  {
+    "_id": "86xu4b6n5",
+    "name": "Messi",
+    "email": "messi@gmail.com",
+    "phone": "+4434598765",
+    "company": "FIFA",
+    "status": "Lost",
+    "notes": "Lost FIFA 26 finals",
+    "createdAt": "2026-06-06T14:51:24.551Z"
+  },
+  {
+    "_id": "95jso1wu6",
+    "name": "Example",
+    "email": "example@gmail.com",
+    "phone": "+134534567",
+    "company": "Oppo",
+    "status": "Lost",
+    "notes": "",
+    "createdAt": "2026-06-06T14:54:59.509Z"
+  },
+  {
+    "_id": "wpaj99pyd",
+    "name": "Jane Doe",
+    "email": "jane@gmail.com",
+    "phone": "+912345765334",
+    "company": "Flipkart",
+    "status": "New",
+    "notes": "",
+    "createdAt": "2026-06-06T15:48:00.640Z"
+  },
+  {
+    "_id": "p83h74xbw",
+    "name": "Yogesh Rawat",
+    "email": "rawat@gmail.com",
+    "phone": "+914576534576",
+    "company": "Flipkart",
+    "status": "Contacted",
+    "notes": "",
+    "createdAt": "2026-06-06T15:49:05.692Z"
+  },
+  {
+    "_id": "qrse9tlu5",
+    "name": "Prince",
+    "email": "prince@gmail.com",
+    "phone": "+914567765456",
+    "company": "Apple",
+    "status": "New",
+    "notes": "",
+    "createdAt": "2026-06-06T15:49:56.411Z"
+  },
+  {
+    "_id": "65tckillo",
+    "name": "Heet Mangu",
+    "email": "heet@gmail.com",
+    "phone": "+91458765457",
+    "company": "FIFA",
+    "status": "Contacted",
+    "notes": "",
+    "createdAt": "2026-06-06T15:50:32.353Z"
+  },
+  {
+    "_id": "cdc7zl30e",
+    "name": "Naveen Bablu",
+    "email": "naveen@gmail.com",
+    "phone": "+9165034653",
+    "company": "Amazon",
+    "status": "New",
+    "notes": "",
+    "createdAt": "2026-06-06T15:51:22.215Z"
+  },
+  {
+    "_id": "zqghysoj9",
+    "name": "Prachi",
+    "email": "prachi@gmail.com",
+    "phone": "+444568984",
+    "company": "Apple",
+    "status": "Converted",
+    "notes": "",
+    "createdAt": "2026-06-06T15:57:08.248Z"
+  },
+  {
+    "_id": "880a9zvri",
+    "name": "John Doe",
+    "email": "lead_e8rgs@example.com",
+    "phone": "+15555550199",
+    "company": "ACME Corp",
+    "status": "New",
+    "notes": "Test lead created via automated E2E script.",
+    "createdBy": "0zqiwxsyu",
+    "createdAt": "2026-06-06T18:55:08.603Z",
+    "updatedAt": "2026-06-06T18:55:08.603Z"
+  }
+]

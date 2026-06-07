@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "0zqiwxsyu",
+    "name": "CRM Tester",
+    "email": "testuser_o2y5e@example.com",
+    "password": "$2b$10$3BxebnLfCPQmyMd.FU.txuDzBuwrOtyWoMpx0Jc.EGq44zvxlnCE6",
+    "createdAt": "2026-06-06T18:55:08.497Z",
+    "updatedAt": "2026-06-06T18:55:08.497Z"
+  },
+  {
+    "_id": "gpgfdnh5k",
+    "name": "Jinit Rathod",
+    "email": "jinit24@gmail.com",
+    "password": "$2b$10$VQnXDlD7CXN.GiMDhsPqj.fsvYqDJ3foY92VypDZ6CuJ/i906WYfy",
+    "createdAt": "2026-06-06T19:04:14.383Z",
+    "updatedAt": "2026-06-06T19:04:14.383Z"
+  },
+  {
+    "_id": "wh34f6khr",
+    "name": "Example",
+    "email": "example@gmail.com",
+    "password": "$2b$10$dMsUknl2aEsAWOWttmtifOY00It3OKp8ASxffoc3PjkVbH6t/1Yoi",
+    "createdAt": "2026-06-06T19:25:14.924Z",
+    "updatedAt": "2026-06-06T19:25:14.924Z"
+  },
+  {
+    "_id": "3h5cnwbox",
+    "name": "Jinit Rathod",
+    "email": "jinitrathod24@gmail.com",
+    "password": "$2b$10$XrKKIKoIQZx2iR6yrm7ym.tCMdeRogUOqkywFlSNebBW51e/0M8gi",
+    "createdAt": "2026-06-07T08:47:44.158Z",
+    "updatedAt": "2026-06-07T08:47:44.158Z"
+  },
+  {
+    "_id": "wwoizzbsz",
+    "name": "example1",
+    "email": "example1@gmail.com",
+    "password": "$2b$10$vuh.uS.YbFmvA/wNl7qNVOgncdpn46qVx4f2rC3N66zvg.sjJl4lq",
+    "createdAt": "2026-06-07T08:54:41.223Z",
+    "updatedAt": "2026-06-07T08:54:41.223Z"
+  }
+]
